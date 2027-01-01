@@ -1,0 +1,39 @@
+{
+  "source": {
+    "apiId": "6a4ecdbf-b219-4505-8277-5ec4b1ac14f8",
+    "path": "/wan/videos"
+  },
+  "catalog": {
+    "models": [
+      "wan2.6-i2v",
+      "wan2.6-r2v",
+      "wan2.6-i2v-flash",
+      "wan2.6-t2v",
+      "wan3.0-video",
+      "happywan",
+      "happywan-prime",
+      "wan3.0-video-prime",
+      "wan2.6-r2v-flash",
+      "wan2.7-t2v",
+      "wan2.7-i2v",
+      "wan2.7-r2v",
+      "wan2.7-videoedit"
+    ],
+    "actions": [
+      "text2video",
+      "image2video"
+    ],
+    "mediaTypes": [
+      "first_frame",
+      "last_frame",
+      "reference_image",
+      "reference_video",
+      "reference_audio",
+      "file",
+      "link",
+      "driving_audio",
+      "first_clip",
+      "video"
+    ]
+  }
+}
